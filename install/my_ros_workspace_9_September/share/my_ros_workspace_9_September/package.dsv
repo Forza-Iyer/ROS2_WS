@@ -1,0 +1,6 @@
+source;share/my_ros_workspace_9_September/hook/pythonpath.ps1
+source;share/my_ros_workspace_9_September/hook/pythonpath.dsv
+source;share/my_ros_workspace_9_September/hook/pythonpath.sh
+source;share/my_ros_workspace_9_September/hook/ament_prefix_path.ps1
+source;share/my_ros_workspace_9_September/hook/ament_prefix_path.dsv
+source;share/my_ros_workspace_9_September/hook/ament_prefix_path.sh

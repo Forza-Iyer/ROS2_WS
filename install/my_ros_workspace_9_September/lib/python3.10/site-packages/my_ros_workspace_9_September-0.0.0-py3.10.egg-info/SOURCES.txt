@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+../../build/my_ros_workspace_9_September/my_ros_workspace_9_September.egg-info/PKG-INFO
+../../build/my_ros_workspace_9_September/my_ros_workspace_9_September.egg-info/SOURCES.txt
+../../build/my_ros_workspace_9_September/my_ros_workspace_9_September.egg-info/dependency_links.txt
+../../build/my_ros_workspace_9_September/my_ros_workspace_9_September.egg-info/entry_points.txt
+../../build/my_ros_workspace_9_September/my_ros_workspace_9_September.egg-info/requires.txt
+../../build/my_ros_workspace_9_September/my_ros_workspace_9_September.egg-info/top_level.txt
+../../build/my_ros_workspace_9_September/my_ros_workspace_9_September.egg-info/zip-safe
+my_ros_workspace_9_September/__init__.py
+resource/my_ros_workspace_9_September
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

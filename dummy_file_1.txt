@@ -1,0 +1,11 @@
+gedit bash.rc = This command can get access to bash rc file
+mkdir batch-1 = This command helps one to make a new folder in home page
+cd batch-1 = This command takes us to batch-1 folder
+mkdir ros2_ws = This creates the ros2_ws workspace
+mkdir src = This creates the src directory
+ros2 pkg create my_ros_workspace_9_September --build-type ament_python --dependencies rclpy = This creates a new ROS workspace and builds a new python system inside the ROS workspace with a python client 
+colcon build = This command builds and manages packages in ROS
+python3 my_first_node.py = This command shows the edited work in the folder my_first_node.py
+chmod +x my_first_node.py = This command is used to add executable permissions in the file my_first_node.py
+
+
