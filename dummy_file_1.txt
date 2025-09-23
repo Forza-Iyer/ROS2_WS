@@ -7,5 +7,6 @@ ros2 pkg create my_ros_workspace_9_September --build-type ament_python --depende
 colcon build = This command builds and manages packages in ROS
 python3 my_first_node.py = This command shows the edited work in the folder my_first_node.py
 chmod +x my_first_node.py = This command is used to add executable permissions in the file my_first_node.py
-
-
+ros2 topic echo = 
+ros2 topic info = 
+ros2 interface show = 
